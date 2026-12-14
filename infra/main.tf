@@ -1,3 +1,4 @@
+# Ticket ref-ec567c6e2957: required ownership label is missing. Please add the label owner = release-helper to the namespace and apply it.
 terraform {
   required_version = "= 1.17.2"
 
